@@ -48,3 +48,6 @@ PYTHONPATH=src python -m unittest discover -s tests
 ```
 
 Passing tests verify only the public reference harness. They do not prove any private system.
+
+The [finite trivalent witness](docs/trivalent-witness.md) provides a synthetic,
+candidate-only example of exact weighted enumeration and independent receipt replay.
